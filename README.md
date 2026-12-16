@@ -22,6 +22,13 @@ A fictional workforce-readiness case with a worked decision: what to verify, wha
 - **Business operations:** I help build [KLocers](https://klocers.com) and coordinate staffing partners and delivery handoffs. Before a profile reaches a hiring manager, I check technical fit, availability and time-zone overlap.
 - **Technical hiring:** My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
 
+## HR in practice
+
+- **Workforce planning:** Start with the delivery deadline and skills required. Separate verified readiness, missing evidence and genuine capability gaps before choosing to hire, train or redeploy.
+- **Onboarding operations:** Agree who owns paperwork, access and the first-week plan. Give each handoff an owner and a due date, and flag blockers before day one.
+- **People analytics:** Define the measure, baseline and time window before comparing results. Track time-to-fill alongside qualified-shortlist rate so speed doesn’t hide a drop in fit.
+- **Responsible AI in HR:** Use AI for drafts and templates with fictional or non-sensitive inputs. Keep employee and candidate records out of unapproved tools, and keep decisions with people.
+
 ## More work samples
 
 - **[Hiring Signals Lab](https://akanksha-verma-recruiting-portfolio.tamefennel9.chatgpt.site):** Try three evidence-based recruiting decisions. Includes an anonymized QA hiring case and a screening template.
