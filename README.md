@@ -8,11 +8,19 @@ I help engineering leaders answer a practical question: **Can we deliver the pla
 **Start here: [Can we staff the launch with the team we have?](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/hrbp-capability-review.md)**  
 A fictional workforce-readiness case with a worked decision: what to verify, what to train for, and when to bring in additional capacity.
 
+## Talent Acquisition Lead highlights
+
+- **80+ concurrent requisitions** at Photon across India, Singapore and the UAE.
+- **Four-person recruiting team** led at Hiyamee, supporting US and UK product clients.
+- **30% reduction in time-to-hire** at Hiyamee, as noted on my [LinkedIn profile](https://www.linkedin.com/in/akankshaverma-shrmcp/).
+
+[Technical sourcing playbook](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/boolean-sourcing-library.md) · [Engineering interview scorecards](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/engineering-interview-scorecards.md)
+
 ## Where I’ve done the work
 
 - **HR business partnering:** At KLoC Technologies, I support role and competency mapping and audit readiness. I separate the role benchmark, verified evidence and follow-up action so an incomplete record doesn’t get mistaken for a performance gap.
 - **Business operations:** I help build [KLocers](https://klocers.com) and coordinate staffing partners and delivery handoffs. Before a profile reaches a hiring manager, I check technical fit, availability and time-zone overlap.
-- **Global technical hiring:** At Photon, I managed 80+ concurrent requisitions across India, Singapore and the UAE. At Hiyamee, I led a four-person recruiting team supporting US and UK product clients and reduced time-to-hire by **30%**, as noted in my [LinkedIn profile](https://www.linkedin.com/in/akankshaverma-shrmcp/). My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
+- **Technical hiring:** My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
 
 ## More work samples
 
