@@ -12,7 +12,7 @@ A fictional workforce-readiness case with a worked decision: what to verify, wha
 
 - **HR business partnering:** At KLoC Technologies, I support role and competency mapping and audit readiness. I separate the role benchmark, verified evidence and follow-up action so an incomplete record doesn’t get mistaken for a performance gap.
 - **Business operations:** I help build [KLocers](https://klocers.com) and coordinate staffing partners and delivery handoffs. Before a profile reaches a hiring manager, I check technical fit, availability and time-zone overlap.
-- **Global technical hiring:** At Photon, I managed 80+ concurrent requisitions across India, Singapore and the UAE. At Hiyamee, I led a four-person recruiting team. My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
+- **Global technical hiring:** At Photon, I managed 80+ concurrent requisitions across India, Singapore and the UAE. At Hiyamee, I led a four-person recruiting team supporting US and UK product clients and reduced time-to-hire by **30%**, as noted in my [LinkedIn profile](https://www.linkedin.com/in/akankshaverma-shrmcp/). My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
 
 ## More work samples
 
