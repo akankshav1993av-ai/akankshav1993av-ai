@@ -1,27 +1,24 @@
 # Akanksha Verma, SHRM-CP
 
-**HR Business Partner | Business Operations | AI for HR | Published Author**  
-Bengaluru, India
+**HR Business Partner | People & Business Operations | Responsible AI in HR**  
+Bengaluru, India · Published Kindle author
 
-I started in engineering. As an HR business partner, I still begin with a practical question: **What does the business need to deliver, and what would help the team deliver it?**
+I help engineering leaders answer a practical question: **Can we deliver the plan with the team we have?** I bring an engineering background to HR business partnering, translating delivery needs into role requirements, staffing decisions and clear handoffs.
 
-At KLoC Technologies, I work across HR business partnering, business operations and technical hiring. I help translate business and staffing needs into clear role requirements, keep stakeholders aligned on decisions, and support the people processes that carry the work from intake through onboarding.
+**Start here: [Can we staff the launch with the team we have?](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/hrbp-capability-review.md)**  
+A fictional workforce-readiness case with a worked decision: what to verify, what to train for, and when to bring in additional capacity.
 
-## How I work across the business
+## Where I’ve done the work
 
-| Area | What I do |
-|---|---|
-| **HR business partnering** | Work with managers on role and capability needs. Support competency mapping and audit readiness by separating assessment criteria, evidence and follow-up actions. |
-| **Business operations** | Help build [KLocers](https://klocers.com), KLoC Technologies’ talent platform. Coordinate staffing partners, readiness checks and handoffs so hiring teams can see technical fit, availability and time-zone overlap before a profile reaches them. |
-| **Technical talent acquisition** | Recruit across AI/ML, data, cloud, defensive security, VLSI and embedded systems. At Photon, I managed 80+ concurrent requisitions across India, Singapore and the UAE. At Hiyamee, I led a four-person recruiting team. |
+- **HR business partnering:** At KLoC Technologies, I support role and competency mapping and audit readiness. I separate the role benchmark, verified evidence and follow-up action so an incomplete record doesn’t get mistaken for a performance gap.
+- **Business operations:** I help build [KLocers](https://klocers.com) and coordinate staffing partners and delivery handoffs. Before a profile reaches a hiring manager, I check technical fit, availability and time-zone overlap.
+- **Global technical hiring:** At Photon, I managed 80+ concurrent requisitions across India, Singapore and the UAE. At Hiyamee, I led a four-person recruiting team. My hiring work spans AI/ML, data, cloud, cybersecurity, VLSI and embedded systems.
 
-## Explore the work
+## More work samples
 
-- **[Boolean sourcing library](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/boolean-sourcing-library.md)** — Six technical searches and a screening question for each.
-- **[Engineering interview scorecards](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/engineering-interview-scorecards.md)** — Structured rubrics for QA automation and embedded firmware.
-- **[Hiring Signals Lab & recruiting portfolio](https://akanksha-verma-recruiting-portfolio.tamefennel9.chatgpt.site)** — Try three hiring decisions and see the evidence behind each recommendation. Includes a screening template and an anonymized QA hiring case.
-- **Engineering hiring example:** For an intermittent CI failure, I look for evidence that a candidate can isolate the cause and verify a durable fix. A list of automation tools isn’t enough.
-- **People operations example:** In a competency matrix, I keep the role benchmark, verified evidence and next action separate. A missing record is an evidence gap, not a low competency score.
+- **[Hiring Signals Lab](https://akanksha-verma-recruiting-portfolio.tamefennel9.chatgpt.site):** Try three evidence-based recruiting decisions. Includes an anonymized QA hiring case and a screening template.
+- **[Engineering interview scorecards](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/engineering-interview-scorecards.md):** Anchored rubrics for QA automation and embedded firmware.
+- **[Boolean sourcing library](https://github.com/akankshav1993av-ai/akankshav1993av-ai/blob/main/work-samples/boolean-sourcing-library.md):** Six starter searches with one screening question per role.
 
 ## Publications & Thought Leadership
 
@@ -37,8 +34,10 @@ An illustrated guide for recruiters and HR teams who want to use AI on real work
 **Author:** Akanksha Verma · **Format:** Kindle eBook · **Language:** English  
 **Published:** 12 December 2026 · **ASIN:** B0HVBGH4Z7
 
+[View the GitHub publication release](https://github.com/akankshav1993av-ai/akankshav1993av-ai/releases/tag/book-v1.0.0)
+
 ## Connect
 
-I’m interested in HR business partnering, people operations and technical talent roles with global product and engineering teams.
+I’m interested in HR business partnering and people operations for global product teams, global capability centres (GCCs) and multinational engineering organisations.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/akankshaverma-shrmcp/)
